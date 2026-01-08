@@ -1,0 +1,7 @@
+{
+  "name": "Sistem Informasi Desa Digital (SIDD)",
+  "description": "A modern population database and village administration system for automated document management and resident data tracking.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
